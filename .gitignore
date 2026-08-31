@@ -1,0 +1,34 @@
+# Build output
+bin/
+obj/
+
+# IDE
+.idea/
+.vs/
+.vscode/
+
+# Rider / ReSharper
+*.sln.iml
+*.DotSettings.user
+
+# Visual Studio user files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# NuGet
+packages/
+*.nupkg
+
+# Test results / coverage
+TestResults/
+coverage/
+coverage.*
